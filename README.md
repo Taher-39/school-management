@@ -1,5 +1,7 @@
 # 🎓 School Management API
 
+Live demo: https://school-management-theta-one.vercel.app/
+
 Node.js + Express + TypeScript + MySQL REST API for managing school data with proximity-based sorting.
 
 ---
